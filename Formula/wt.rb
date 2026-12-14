@@ -5,23 +5,23 @@ class Wt < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/gugahoi/wt/releases/download/v1.6.0/wt-v1.6.0-darwin-arm64.tar.gz"
-      sha256 "ff68e2130d5756c4f5e6e82c0a42f2ac965f668dec9ba3b9709a2f25733ff1e9"
+      url "https://github.com/gugahoi/wt/releases/download/v1.6.1/wt-v1.6.1-darwin-arm64.tar.gz"
+      sha256 "cd08e986b1f92545b9d53f81a2479c1610fbbd439b0badd6743d5784d23c9299"
     end
     on_intel do
-      url "https://github.com/gugahoi/wt/releases/download/v1.6.0/wt-v1.6.0-darwin-amd64.tar.gz"
-      sha256 "4352f5fdb3a44df639e407677d95f6c71710bf63e7dc0603453f23966f033038"
+      url "https://github.com/gugahoi/wt/releases/download/v1.6.1/wt-v1.6.1-darwin-amd64.tar.gz"
+      sha256 "b796cc01a07b1bfa6132ef1a00ce81afcbeaa44e36fab097dd54a8f832e08283"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gugahoi/wt/releases/download/v1.6.0/wt-v1.6.0-linux-arm64.tar.gz"
-      sha256 "727a81d92c9b2556fe0ff6f833ef602c191640665e7be2ff93f74226b9b89693"
+      url "https://github.com/gugahoi/wt/releases/download/v1.6.1/wt-v1.6.1-linux-arm64.tar.gz"
+      sha256 "c07a1a9e7eb5b4589f7157a8375dc722e677e6d90ef359d737223160fcc6273e"
     end
     on_intel do
-      url "https://github.com/gugahoi/wt/releases/download/v1.6.0/wt-v1.6.0-linux-amd64.tar.gz"
-      sha256 "610a3839940596864c06c88f19efd0a685afcb863f79dcd40bd01034cf2d102f"
+      url "https://github.com/gugahoi/wt/releases/download/v1.6.1/wt-v1.6.1-linux-amd64.tar.gz"
+      sha256 "4e671e5301277bbed824753b89a70ac5a7431d325a9fe9dec17fedc4f0a6e153"
     end
   end
 
